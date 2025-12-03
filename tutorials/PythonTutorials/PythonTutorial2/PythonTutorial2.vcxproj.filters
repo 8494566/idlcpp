@@ -21,6 +21,8 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="..\..\..\bin\tutorial2.py" />
-    <None Include="..\..\Common\Tutorial2.i" />
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="..\..\Common\Tutorial2.i" />
   </ItemGroup>
 </Project>

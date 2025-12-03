@@ -1,4 +1,4 @@
-﻿import pafpython;
-paf = pafpython.paf;
+﻿import pafpython
+paf = pafpython.paf
 
-paf.tutorial.Test.Run();
+paf.tutorial.Test.Run()

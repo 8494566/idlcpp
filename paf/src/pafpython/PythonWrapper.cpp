@@ -239,7 +239,7 @@ pafcore::Variant* PythonToVariant(pafcore::Variant* value, PyObject* pyObject)
 	else if(PyUnicode_Check(pyObject))
 	{
 		Py_ssize_t size;
-		char* s = PyUnicode_AsUTF8AndSize(pyObject, &size);
+		char* s = (char*)PyUnicode_AsUTF8AndSize(pyObject, &size);
 		value->assignPrimitivePtr(RuntimeTypeOf<char>::RuntimeType::GetSingleton(), (void*)s, true, ::pafcore::Variant::by_ptr);
 	}
 	return res;
